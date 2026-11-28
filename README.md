@@ -102,6 +102,64 @@ python3 jobnimbus_agent.py tools     # list Cotlet.dev tools
 python3 jobnimbus_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in JobNimbus
+
+These are real jobs JobNimbus users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in JobNimbus account.
+
+### Estimates and past customers
+
+#### Can ChatGPT or Claude follow up my unanswered estimates in JobNimbus?
+
+Yes. With Cotlet, ChatGPT or Claude lists the estimates in your signed-in JobNimbus account that were sent more than 5 days ago with no answer, and drafts a follow-up for each customer. Nothing is sent until you say yes.
+
+Ask your agent: "List JobNimbus estimates sent over 5 days ago with no answer and draft a follow-up for each customer. Send nothing until I say so."
+
+As an API endpoint: Yes. Save the unanswered-estimate list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can AI run follow-ups for my past JobNimbus customers?
+
+Yes. With Cotlet, your agent finds customers in JobNimbus whose job closed more than a year ago, drafts a short check-in text or email for each and sends it after your OK. Nothing is sent until you say yes.
+
+Ask your agent: "Find JobNimbus customers whose job closed over a year ago and draft a short check-in message for each. Show me the list before sending."
+
+As an API endpoint: Yes. Save the past-customer list as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier.
+
+### Jobs and profit
+
+#### Can AI track job profit in JobNimbus from my supplier invoices?
+
+Yes. JobNimbus has a Profit Tracker tab on each job for estimates, material orders and work orders. With Cotlet, your agent also reads supplier invoices you upload, adds up the materials and shows your profit against the contract.
+
+Ask your agent: "Add up the material invoices for the Miller job in JobNimbus and show my profit against the contract."
+
+As an API endpoint: Yes. Save the profit check as an endpoint in Cotlet and call it from n8n, Make or Zapier when a job closes.
+
+#### Can ChatGPT or Claude show me which jobs are stuck on my JobNimbus board?
+
+Yes. With Cotlet, your agent reads the Jobs board in your signed-in JobNimbus account, lists jobs that have sat in one status for more than 10 days and names the sales rep and a next step for each.
+
+Ask your agent: "Which JobNimbus jobs have sat in one board status for over 10 days? List the owner and a next step for each."
+
+As an API endpoint: Yes. Save the stuck-jobs list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email your reps.
+
+### Leads and sales numbers
+
+#### Can ChatGPT or Claude add a lead from a phone call in JobNimbus?
+
+Yes. With Cotlet, your agent takes your call notes, creates the contact in your signed-in JobNimbus account, adds a job with them and puts it in the Lead status. Nothing is created until you say yes.
+
+Ask your agent: "Create a JobNimbus contact and job from these call notes and put the job in Lead. Show me the details before saving."
+
+As an API endpoint: Yes. Save the lead step as an endpoint in Cotlet and call it from n8n, Make or Zapier whenever a call comes in.
+
+#### Can ChatGPT or Claude give me my weekly sales numbers from JobNimbus?
+
+Yes. With Cotlet, your agent reads the Sold column of your JobNimbus board and counts the jobs sold this week, by sales rep, with the total value. It is a read only report, so nothing changes in JobNimbus.
+
+Ask your agent: "How many JobNimbus jobs were sold this week, by sales rep, and what is the total value?"
+
+As an API endpoint: Yes. Save the weekly numbers as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to post them to your team.
+
 ## Questions from JobNimbus users
 
 **Does JobNimbus have an API?**
